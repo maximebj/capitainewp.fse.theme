@@ -10,6 +10,10 @@
             "allowCustomContentAndWideSize": true,
             "allowEditing": true
         },
+        "viewport": {
+            "mobile": "480px",
+            "tablet": "782px"
+        },
         "color": {
             "text": true,
             "background": true,

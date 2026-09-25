@@ -105,6 +105,23 @@ function capitaine_filter_theme_json_theme($theme_json)
 //add_filter('wp_theme_json_data_theme', 'capitaine_filter_theme_json_theme');
 
 
+# Modifier les breakpoints du theme.json directement depuis le code en hookant le theme.json
+# Dans https://capitainewp.io/formations/wordpress-full-site-editing/fse-responsive/#modifier-les-valeurs-des-breakpoints-responsives
+function capitaine_change_breakpoints($theme_json)
+{
+    return $theme_json->update_with( [
+		'version'  => 3,
+		'settings' => [
+			'viewport' => [
+				'mobile' => '600px',
+				'tablet' => '1024px',
+			],
+		],
+	] );
+}
+//add_filter('wp_theme_json_data_theme', 'capitaine_change_breakpoints');
+
+
 # Ajouter des catégories de compositions personnalisées
 # Dans https://capitainewp.io/formations/wordpress-full-site-editing/categories-compositions/#declarer-des-categories-de-compositions
 function capitaine_register_patterns_categories()
