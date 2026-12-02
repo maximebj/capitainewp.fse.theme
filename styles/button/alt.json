@@ -3,11 +3,14 @@
     "version": 3,
     "title": "Alternatif",
     "slug": "alt",
-    "blockTypes": ["core/button"],
+    "blockTypes": [
+        "core/button"
+    ],
     "styles": {
         "color": {
             "background": "var:custom|color|secondary-alt",
             "text": "var:preset|color|base"
-        }
+        },
+        "css": "&:hover { background: var(--wp--custom--color--secondary-hover) }"
     }
 }

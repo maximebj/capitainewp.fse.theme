@@ -11,8 +11,8 @@
             "allowEditing": true
         },
         "viewport": {
-            "mobile": "480px",
-            "tablet": "782px"
+            "mobile": "768px",
+            "tablet": "1024px"
         },
         "color": {
             "text": true,
@@ -319,12 +319,17 @@
                 {
                     "name": "Standard - 4:3",
                     "slug": "standard",
-                    "ratio": "1.3333"
+                    "ratio": "4/3"
                 },
                 {
                     "name": "Large - 16:9",
                     "slug": "wide",
-                    "ratio": "1.7778"
+                    "ratio": "16/9"
+                },
+                {
+                    "name": "Ultra large - 21:9",
+                    "slug": "ultrawide",
+                    "ratio": "21/9"
                 }
             ]
         },

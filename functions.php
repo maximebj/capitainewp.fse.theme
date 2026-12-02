@@ -211,6 +211,19 @@ function capitaine_related_posts_query($query_vars, $block_instance)
 }
 add_filter("query_loop_block_query_vars", "capitaine_related_posts_query", 10, 2);
 
+# Séparer la recherche des pages et des articles dans search.html
+function capitaine_constraint_search($query_vars, $block_instance)
+{
+    $query_id = $block_instance->context["queryId"] ?? null;
+
+    if (is_search() && in_array($query_id, [101, 102], true)) {
+        $query_vars["s"] = get_search_query(false);
+    }
+
+    return $query_vars;
+}
+add_filter("query_loop_block_query_vars", "capitaine_constraint_search", 10, 2);
+
 # Modifier les paramètres de la requête principale dans les pages d'archives
 # Dans : https://capitainewp.io/formations/wordpress-full-site-editing/modifier-parametres-boucles-requetes-php/#modifier-la-boucle-de-requete-principale
 function capitaine_override_main_query($query)
