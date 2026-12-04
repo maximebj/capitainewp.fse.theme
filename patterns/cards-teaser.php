@@ -20,7 +20,7 @@
       <!-- /wp:paragraph -->
 
       <!-- wp:heading {"level":3,"fontSize":"l"} -->
-      <h3 class="wp-block-heading has-l-font-size">Le titre de la carte</h3>
+      <h3 class="wp-block-heading has-l-font-size"><?php esc_html_e('Le titre de la carte', 'capitainewp'); ?></h3>
       <!-- /wp:heading -->
     </div>
     <!-- /wp:group -->
